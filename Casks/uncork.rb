@@ -1,6 +1,6 @@
 cask "uncork" do
-  version "1.7.3.1"
-  sha256 "eefdbad41edac31e74252b609fb7d106096177c31e61931ed97f53dca438165b"
+  version "1.7.6"
+  sha256 "b3ee3f4a863fb07556db563b1aa75defc7926f2ec26b8caf00f225807f7d05df"
 
   url "https://uncorkmac.com/updates/Uncork-#{version}.dmg"
   name "Uncork"
