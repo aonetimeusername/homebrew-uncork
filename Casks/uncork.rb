@@ -1,6 +1,6 @@
 cask "uncork" do
-  version "1.7.7"
-  sha256 "eed10c50dcedf35e3928deed2ebd01ee13553e989b8cfcb5eeb5f8b4b2ce412c"
+  version "1.7.9"
+  sha256 "20798a054c8d2fef9a0557d3b310040897def7522b7724854458324a3abe76df"
 
   url "https://github.com/aonetimeusername/uncork-releases/releases/download/v#{version}/Uncork-#{version}.dmg"
   name "Uncork"
